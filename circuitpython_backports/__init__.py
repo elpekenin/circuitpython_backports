@@ -10,12 +10,10 @@ try:
     import typing
 except ImportError:
     # CircuitPython
-    from . import (
-        _abc as abc,
-        _contextlib as contextlib,
-        _functools as functools,
-        _typing as typing,
-    )
+    from . import _abc as abc
+    from . import _contextlib as contextlib
+    from . import _functools as functools
+    from . import _typing as typing
 
 
 __all__ = (
